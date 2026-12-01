@@ -8,12 +8,13 @@ from reports.zone import annotate_in_zone
 
 
 def admin_feature_collection(queryset):
+    """Sérialise les signalements filtrés pour la carte privée, avec une limite de résultats."""
     limit = settings.ADMIN_MAP_MAX_FEATURES
     rows = list(
         annotate_in_zone(queryset)
         .annotate(geometry_json=AsGeoJSON("location", precision=6))
         .only("reference", "status", "accident_type", "accident_cause", "severity", "accident_date",
-              "accident_time", "injured_count", "death_count", "is_anonymous")
+              "accident_time", "injured_count", "death_count", "is_anonymous", "description")
         .order_by("-accident_date", "-accident_time", "pk")[: limit + 1]
     )
     truncated = len(rows) > limit
@@ -37,6 +38,7 @@ def admin_feature_collection(queryset):
                 "deaths": r.death_count,
                 "anonymous": r.is_anonymous,
                 "in_zone": r.in_zone,
+                "description": r.description,
             },
         }
         for r in rows[:limit]

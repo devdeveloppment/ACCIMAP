@@ -29,3 +29,11 @@ l'interface (« Zone indicative approximative (non officielle) »).
    message d'avertissement et la vérification serveur utilisent automatiquement le nouveau polygone.
 
 Tant que `COVERAGE_ZONE_IS_OFFICIAL` n'est pas `True`, la zone reste présentée comme non officielle.
+
+## Données historiques versionnées
+
+Les exports historiques vérifiés sont conservés dans `data/historical/`. Ils sont importés au démarrage
+du conteneur par `python manage.py import_historical_reports`, après les migrations.
+
+L'import est idempotent : les références déjà présentes ne sont pas dupliquées et ne sont jamais écrasées
+silencieusement si leurs données diffèrent de la source. La restauration ne supprime aucune donnée existante.

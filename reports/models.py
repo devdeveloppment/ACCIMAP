@@ -129,6 +129,23 @@ class AccidentReport(models.Model):
         default=False,
         help_text="Créé par la commande seed_demo : ne correspond pas à un accident réel.",
     )
+    coverage_zone_label = models.CharField(
+        "zone de couverture historique",
+        max_length=30,
+        blank=True,
+        help_text="Libellé historique tel que fourni par la source (dans/hors zone).",
+    )
+    historical_photo_count = models.PositiveSmallIntegerField(
+        "nombre historique de photos",
+        null=True,
+        blank=True,
+        validators=[MaxValueValidator(500)],
+    )
+    historical_source_file = models.CharField(
+        "fichier source historique",
+        max_length=255,
+        blank=True,
+    )
     created_at = models.DateTimeField("date du signalement", auto_now_add=True)
     updated_at = models.DateTimeField("dernière modification", auto_now=True)
 

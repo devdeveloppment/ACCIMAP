@@ -16,6 +16,11 @@ if [ "${SEED_DEMO:-False}" = "True" ]; then
     python manage.py seed_demo
 fi
 
+# Restauration idempotente des données historiques versionnées.
+# Les références déjà présentes ne sont jamais écrasées : les différences sont signalées.
+python manage.py import_historical_reports \
+    --source data/historical/accimap_signalements_2026-10-12.csv
+
 exec gunicorn config.wsgi:application \
     --bind "0.0.0.0:${PORT:-10000}" \
     --workers "${WEB_CONCURRENCY:-2}" \

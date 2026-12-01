@@ -24,6 +24,8 @@
         <dt class="col-sm-4">Véhicules impliqués</dt><dd class="col-sm-8">{{ report.vehicle_count|default_if_none:"Non renseigné" }}</dd>
         <dt class="col-sm-4">Blessés</dt><dd class="col-sm-8">{{ report.injured_count }}</dd>
         <dt class="col-sm-4">Décès</dt><dd class="col-sm-8">{{ report.death_count }}</dd>
+        <dt class="col-sm-4">Photos historiques</dt><dd class="col-sm-8">{{ report.historical_photo_count|default_if_none:"Non renseigné" }}</dd>
+        <dt class="col-sm-4">Zone historique</dt><dd class="col-sm-8">{{ report.coverage_zone_label|default:"Non renseignée" }}</dd>
         <dt class="col-sm-4">Description</dt><dd class="col-sm-8">{% if report.description %}{{ report.description|linebreaksbr }}{% else %}<span class="text-muted">Aucune description.</span>{% endif %}</dd>
         <dt class="col-sm-4">Déclarant</dt>
         <dd class="col-sm-8" id="declarant">

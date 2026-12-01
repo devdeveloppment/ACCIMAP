@@ -1,0 +1,67 @@
+﻿Référence;Date de l'accident;Heure;Type d'accident;Cause de l'accident;Gravité;Statut;Mode;Latitude;Longitude;Zone de couverture;Véhicules impliqués (approx.);Blessés;Décès;Description;Photos (nombre);Signalé le;Modifié le;Traité le;Donnée de démonstration
+ACC-2026-000069;2026-10-11;23:15;Collision;Défaillance mécanique;Très grave;Vérifié;Anonyme;6.190742;1.237287;Dans la zone;2;1;0;;0;2026-10-11 23:18;2026-10-11 23:21;2026-10-11 23:21;Non
+ACC-2026-000063;2026-10-11;22:54;Renversement;Vitesse excessive;Très grave;Vérifié;Anonyme;6.190654;1.168047;Dans la zone;2;2;0;;0;2026-10-11 22:55;2026-10-11 23:19;2026-10-11 23:19;Non
+ACC-2026-000061;2026-10-11;19:09;Sortie de voie;Mauvaises conditions météorologiques et état de la chaussée;Moyenne;Vérifié;Anonyme;6.127750;1.223946;Dans la zone;1;2;0;;1;2026-10-11 19:13;2026-10-11 23:19;2026-10-11 23:19;Non
+ACC-2026-000044;2026-10-11;15:57;Perte de contrôle;Vitesse excessive;Moyenne;Vérifié;Anonyme;6.240590;1.205402;Dans la zone;1;2;0;;0;2026-10-11 15:58;2026-10-11 15:58;2026-10-11 15:58;Non
+ACC-2026-000039;2026-10-11;06:48;Collision;;Grave;Vérifié;Anonyme;6.220560;1.215307;Dans la zone;1;3;0;;0;2026-10-11 06:51;2026-10-11 15:51;2026-10-11 15:51;Non
+ACC-2026-000009;2026-10-10;13:48;Accident à une intersection;;Grave;Vérifié;Anonyme;6.130406;1.212270;Dans la zone;2;3;0;excès de vitesse;0;2026-10-10 13:49;2026-10-10 14:09;2026-10-10 14:09;Non
+ACC-2026-000008;2026-10-10;13:47;Renversement;;Faible;Vérifié;Identifié;6.136161;1.228981;Dans la zone;2;1;0;mauvais état des engins;0;2026-10-10 13:48;2026-10-10 14:09;2026-10-10 14:09;Non
+ACC-2026-000007;2026-10-10;13:34;Collision;;Moyenne;Vérifié;Identifié;6.250215;1.177365;Dans la zone;2;2;0;excès de vitesse;0;2026-10-10 13:47;2026-10-10 14:09;2026-10-10 14:09;Non
+ACC-2026-000006;2026-10-10;10:05;Perte de contrôle;;Moyenne;Vérifié;Identifié;6.259793;1.163390;Dans la zone;1;1;0;pas b;0;2026-10-10 10:07;2026-10-10 13:24;2026-10-10 13:24;Non
+ACC-2026-000005;2026-10-09;17:55;Accident impliquant un piéton;;Très grave;Vérifié;Identifié;6.235914;1.147768;Hors zone;1;1;0;Accident impliquant un piéton;0;2026-10-09 17:57;2026-10-10 14:09;2026-10-10 14:09;Non
+ACC-2026-000004;2026-10-09;16:18;Collision;;Faible;Vérifié;Identifié;6.234634;1.194599;Dans la zone;2;2;0;;1;2026-10-09 16:21;2026-10-09 16:28;2026-10-09 16:28;Non
+ACC-2026-000003;2026-10-09;10:49;Sortie de voie;;Moyenne;Vérifié;Identifié;6.234633;1.194560;Dans la zone;2;1;0;;0;2026-10-09 10:50;2026-10-09 16:28;2026-10-09 16:28;Non
+ACC-2026-000002;2026-10-08;21:09;Accident à une intersection;;Très grave;Vérifié;Identifié;6.234631;1.194562;Dans la zone;5;3;0;;3;2026-10-08 21:10;2026-10-08 21:13;2026-10-08 21:13;Non
+ACC-2026-000001;2026-10-08;08:33;Collision;;Moyenne;Vérifié;Anonyme;6.159649;1.230125;Dans la zone;;0;0;;0;2026-10-08 08:36;2026-10-08 21:14;2026-10-08 21:14;Non
+ACC-2026-000046;2026-09-20;16:04;Sortie de voie;Défaillance mécanique;Grave;Vérifié;Anonyme;6.250280;1.177266;Dans la zone;1;2;0;;0;2026-10-11 16:10;2026-10-11 16:45;2026-10-11 16:45;Non
+ACC-2026-000027;2026-09-20;14:55;Accident impliquant un piéton;;Grave;Vérifié;Anonyme;6.132223;1.214230;Dans la zone;1;2;0;vitesse excessive et manque de concentrations;0;2026-10-10 14:59;2026-10-10 15:02;2026-10-10 15:02;Non
+ACC-2026-000070;2026-09-12;09:58;Collision;Vitesse excessive;Très grave;Vérifié;Anonyme;6.155943;1.231813;Dans la zone;2;1;0;;0;2026-10-12 10:01;2026-10-12 10:07;2026-10-12 10:07;Non
+ACC-2026-000024;2026-09-09;10:40;Renversement;;Moyenne;Vérifié;Anonyme;6.145484;1.204831;Dans la zone;2;1;0;mauvais état de la route et vitesse excessives;0;2026-10-10 14:44;2026-10-10 15:01;2026-10-10 15:01;Non
+ACC-2026-000052;2026-09-08;17:02;Sortie de voie;Vitesse excessive;Moyenne;Vérifié;Anonyme;6.228315;1.226098;Dans la zone;2;1;0;;0;2026-10-11 17:26;2026-10-11 17:27;2026-10-11 17:27;Non
+ACC-2026-000055;2026-09-08;11:47;Accident à une intersection;Mauvaises conditions météorologiques et état de la chaussée;Très grave;Vérifié;Anonyme;6.270315;1.210027;Dans la zone;2;1;0;;0;2026-10-11 17:50;2026-10-11 18:10;2026-10-11 18:10;Non
+ACC-2026-000019;2026-09-03;15:19;Collision;;Moyenne;Vérifié;Anonyme;6.166908;1.222049;Dans la zone;2;3;0;mauvaise manœuvre et vitesse excessive;0;2026-10-10 14:16;2026-10-10 15:00;2026-10-10 15:00;Non
+ACC-2026-000030;2026-08-26;18:06;Collision;;Faible;Vérifié;Anonyme;6.131512;1.236666;Dans la zone;2;1;0;non respect du code;0;2026-10-10 15:40;2026-10-10 15:41;2026-10-10 15:41;Non
+ACC-2026-000026;2026-08-21;14:47;Accident à une intersection;;Grave;Vérifié;Anonyme;6.194132;1.209036;Dans la zone;2;2;0;vitesse excessives et non respect du code de la route;0;2026-10-10 14:55;2026-10-10 15:02;2026-10-10 15:02;Non
+ACC-2026-000068;2026-08-20;15:08;Autre;Défaillance mécanique;Très grave;Vérifié;Anonyme;6.213927;1.133026;Hors zone;2;2;0;;0;2026-10-11 23:10;2026-10-11 23:20;2026-10-11 23:20;Non
+ACC-2026-000015;2026-08-18;14:02;Accident à une intersection;;Moyenne;Vérifié;Anonyme;6.211108;1.244751;Dans la zone;2;2;0;engin défectueux;0;2026-10-10 14:03;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000023;2026-08-17;08:38;Accident à une intersection;;Grave;Vérifié;Anonyme;6.140387;1.221105;Dans la zone;2;3;0;vitesse excessive;0;2026-10-10 14:40;2026-10-10 15:01;2026-10-10 15:01;Non
+ACC-2026-000020;2026-08-12;14:32;Perte de contrôle;;Grave;Vérifié;Anonyme;6.204312;1.256458;Dans la zone;1;1;0;chaussée glissante;0;2026-10-10 14:34;2026-10-10 15:01;2026-10-10 15:01;Non
+ACC-2026-000071;2026-08-12;10:54;Collision;Vitesse excessive;Très grave;En attente;Anonyme;6.120961;1.219687;Dans la zone;2;2;0;un motocycliste a heurter une voiture venant dans le sens opposé dans une mauvaise  manœuvre de dépassement;0;2026-10-12 15:13;2026-10-12 15:13;;Non
+ACC-2026-000047;2026-08-11;13:44;Collision;Mauvaises conditions météorologiques et état de la chaussée;Très grave;Vérifié;Anonyme;6.243667;1.194240;Dans la zone;2;2;0;;0;2026-10-11 16:28;2026-10-11 16:45;2026-10-11 16:45;Non
+ACC-2026-000045;2026-08-11;11:00;Accident impliquant un piéton;Non-respect des règles;Faible;Vérifié;Anonyme;6.202242;1.146724;Hors zone;1;2;0;;0;2026-10-11 16:03;2026-10-11 16:44;2026-10-11 16:44;Non
+ACC-2026-000059;2026-08-07;08:07;Accident à une intersection;Défaillance mécanique;Moyenne;Vérifié;Anonyme;6.339788;1.215345;Hors zone;2;1;0;;0;2026-10-11 18:10;2026-10-11 18:11;2026-10-11 18:11;Non
+ACC-2026-000041;2026-08-06;14:43;Renversement;Non-respect des règles;Moyenne;Vérifié;Anonyme;6.131472;1.236704;Dans la zone;2;3;0;;0;2026-10-11 15:42;2026-10-11 15:51;2026-10-11 15:51;Non
+ACC-2026-000054;2026-07-25;17:41;Perte de contrôle;Vitesse excessive;Moyenne;Vérifié;Anonyme;6.135484;1.259471;Dans la zone;1;1;0;;0;2026-10-11 17:46;2026-10-11 17:46;2026-10-11 17:46;Non
+ACC-2026-000021;2026-07-23;08:34;Accident impliquant un piéton;;Moyenne;Vérifié;Anonyme;6.229358;1.114481;Hors zone;1;2;0;mauvaise traversé de la voie;0;2026-10-10 14:36;2026-10-10 15:01;2026-10-10 15:01;Non
+ACC-2026-000050;2026-07-22;16:41;Accident à une intersection;Défaillance mécanique;Moyenne;Vérifié;Anonyme;6.126196;1.209218;Dans la zone;2;3;0;;0;2026-10-11 16:44;2026-10-11 16:46;2026-10-11 16:46;Non
+ACC-2026-000062;2026-07-18;10:51;Collision;Mauvaises conditions météorologiques et état de la chaussée;Moyenne;Vérifié;Anonyme;6.197697;1.178439;Dans la zone;2;2;0;;0;2026-10-11 22:54;2026-10-11 23:19;2026-10-11 23:19;Non
+ACC-2026-000067;2026-07-16;10:04;Accident impliquant un piéton;Vitesse excessive;Très grave;Vérifié;Anonyme;6.169413;1.199405;Dans la zone;1;2;0;;0;2026-10-11 23:07;2026-10-11 23:20;2026-10-11 23:20;Non
+ACC-2026-000058;2026-07-15;09:05;Renversement;Vitesse excessive;Grave;Vérifié;Anonyme;6.256763;1.112615;Hors zone;2;4;0;;0;2026-10-11 18:07;2026-10-11 18:11;2026-10-11 18:11;Non
+ACC-2026-000036;2026-07-11;09:21;Perte de contrôle;;Grave;Vérifié;Anonyme;6.324781;1.218713;Hors zone;1;2;0;Mauvaise manœuvre plus vitesse excessive;0;2026-10-11 05:24;2026-10-11 05:43;2026-10-11 05:43;Non
+ACC-2026-000016;2026-07-03;09:30;Perte de contrôle;;Faible;Vérifié;Anonyme;6.170221;1.282551;Dans la zone;1;1;0;excès de vitesse;0;2026-10-10 14:06;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000064;2026-07-01;22:55;Sortie de voie;Non-respect des règles;Moyenne;Vérifié;Anonyme;6.186218;1.193590;Dans la zone;1;2;0;;0;2026-10-11 22:57;2026-10-11 23:20;2026-10-11 23:20;Non
+ACC-2026-000042;2026-06-28;15:42;Accident à une intersection;Conduite sous l'emprise des stupéfiants et de l'alcool;Grave;Vérifié;Anonyme;6.119799;1.210925;Dans la zone;2;1;0;;0;2026-10-11 15:45;2026-10-11 15:52;2026-10-11 15:52;Non
+ACC-2026-000048;2026-06-25;08:28;Renversement;Vitesse excessive;Moyenne;Vérifié;Anonyme;6.142776;1.274839;Dans la zone;2;1;0;;0;2026-10-11 16:36;2026-10-11 16:45;2026-10-11 16:45;Non
+ACC-2026-000056;2026-06-24;09:51;Accident à une intersection;Non-respect des règles;Grave;Vérifié;Anonyme;6.188656;1.211242;Dans la zone;2;2;0;;0;2026-10-11 17:57;2026-10-11 18:10;2026-10-11 18:10;Non
+ACC-2026-000018;2026-06-22;14:12;Accident impliquant un piéton;;Grave;Vérifié;Anonyme;6.226219;1.210874;Dans la zone;2;4;0;mauvaise traversée de la route;0;2026-10-10 14:14;2026-10-10 15:00;2026-10-10 15:00;Non
+ACC-2026-000014;2026-06-20;11:04;Renversement;;Moyenne;Vérifié;Anonyme;6.150728;1.286568;Dans la zone;2;2;0;vitesse excessives;0;2026-10-10 14:02;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000013;2026-06-12;13:56;Carambolage / multi-collision;;Très grave;Vérifié;Anonyme;6.238115;1.211749;Dans la zone;4;7;2;engins défectueux ,non respect du code, vitesse excessive;0;2026-10-10 14:00;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000051;2026-06-11;12:51;Accident impliquant un piéton;Conduite sous l'emprise des stupéfiants et de l'alcool;Moyenne;Vérifié;Anonyme;6.151007;1.230075;Dans la zone;1;1;0;;0;2026-10-11 16:57;2026-10-11 17:26;2026-10-11 17:26;Non
+ACC-2026-000025;2026-06-07;16:44;Perte de contrôle;;Moyenne;Vérifié;Anonyme;6.153057;1.217407;Dans la zone;2;3;0;manque de concentrations et vitesse excessive;0;2026-10-10 14:47;2026-10-10 15:02;2026-10-10 15:02;Non
+ACC-2026-000043;2026-05-31;15:45;Accident impliquant un piéton;Non-respect des règles;Faible;Vérifié;Anonyme;6.173647;1.185313;Dans la zone;1;2;0;;0;2026-10-11 15:49;2026-10-11 15:52;2026-10-11 15:52;Non
+ACC-2026-000022;2026-05-29;18:02;Collision;;Moyenne;Vérifié;Anonyme;6.306358;1.215586;Dans la zone;2;2;0;vitesse excessive;0;2026-10-10 14:38;2026-10-10 15:01;2026-10-10 15:01;Non
+ACC-2026-000065;2026-05-29;07:57;Perte de contrôle;Vitesse excessive;Grave;Vérifié;Anonyme;6.213624;1.201706;Dans la zone;1;1;0;;0;2026-10-11 23:00;2026-10-11 23:20;2026-10-11 23:20;Non
+ACC-2026-000066;2026-05-23;09:00;Accident à une intersection;Non-respect des règles;Très grave;Vérifié;Anonyme;6.182674;1.169224;Dans la zone;1;1;0;;0;2026-10-11 23:03;2026-10-11 23:20;2026-10-11 23:20;Non
+ACC-2026-000017;2026-05-12;17:06;Renversement;;Moyenne;Vérifié;Anonyme;6.221703;1.234430;Dans la zone;2;2;0;mauvaise conduite;0;2026-10-10 14:08;2026-10-10 14:11;2026-10-10 14:11;Non
+ACC-2026-000010;2026-05-07;13:50;Sortie de voie;;Faible;Vérifié;Anonyme;6.256627;1.117207;Hors zone;1;1;0;mauvaise conduite;0;2026-10-10 13:51;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000035;2026-05-05;08:13;Renversement;;Moyenne;Vérifié;Anonyme;6.264593;1.136714;Hors zone;2;1;0;Engin défectueux;0;2026-10-11 05:16;2026-10-11 05:42;2026-10-11 05:42;Non
+ACC-2026-000028;2026-05-01;15:12;Autre;;Moyenne;Vérifié;Anonyme;6.132247;1.236333;Dans la zone;1;1;0;embouteillages;0;2026-10-10 15:21;2026-10-10 15:40;2026-10-10 15:40;Non
+ACC-2026-000029;2026-04-30;14:22;Accident à une intersection;;Moyenne;Vérifié;Anonyme;6.117628;1.211442;Dans la zone;2;2;0;non respect des feux tricolores;0;2026-10-10 15:25;2026-10-10 15:40;2026-10-10 15:40;Non
+ACC-2026-000057;2026-04-23;18:58;Accident à une intersection;Vitesse excessive;Faible;Vérifié;Anonyme;6.176877;1.217053;Dans la zone;2;1;0;;0;2026-10-11 18:04;2026-10-11 18:11;2026-10-11 18:11;Non
+ACC-2026-000049;2026-04-23;16:37;Accident à une intersection;Non-respect des règles;Grave;Vérifié;Anonyme;6.136833;1.222414;Dans la zone;2;2;0;;0;2026-10-11 16:40;2026-10-11 16:45;2026-10-11 16:45;Non
+ACC-2026-000012;2026-04-12;17:57;Accident à une intersection;;Moyenne;Vérifié;Anonyme;6.264162;1.159697;Dans la zone;2;1;0;conduite en état d'ébriété;0;2026-10-10 13:56;2026-10-10 14:10;2026-10-10 14:10;Non
+ACC-2026-000038;2026-04-11;12:05;Collision;;Moyenne;Vérifié;Anonyme;6.259052;1.164609;Dans la zone;2;2;0;Vitesses excessive;0;2026-10-11 06:07;2026-10-11 15:51;2026-10-11 15:51;Non
+ACC-2026-000037;2026-04-11;07:53;Collision;;Moyenne;Vérifié;Anonyme;6.173337;1.218830;Dans la zone;2;2;0;non respect des feux tricolore;0;2026-10-11 05:56;2026-10-11 15:50;2026-10-11 15:50;Non
+ACC-2026-000053;2026-03-11;18:26;Collision;Mauvaises conditions météorologiques et état de la chaussée;Moyenne;Vérifié;Anonyme;6.168850;1.200164;Dans la zone;2;1;0;;0;2026-10-11 17:41;2026-10-11 17:46;2026-10-11 17:46;Non
+ACC-2026-000040;2026-03-10;15:35;Collision;Vitesse excessive;Moyenne;Vérifié;Anonyme;6.127922;1.237910;Dans la zone;2;1;0;;0;2026-10-11 15:37;2026-10-11 15:51;2026-10-11 15:51;Non
+ACC-2026-000011;2026-03-10;13:52;Accident impliquant un piéton;;Moyenne;Vérifié;Anonyme;6.247143;1.181099;Dans la zone;1;2;0;excès de vitesse;0;2026-10-10 13:53;2026-10-10 14:10;2026-10-10 14:10;Non
