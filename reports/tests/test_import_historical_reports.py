@@ -1,12 +1,16 @@
 import csv
 import tempfile
+from datetime import timedelta
 from io import StringIO
 from pathlib import Path
 
+from django.contrib.gis.geos import Point
 from django.core.management import call_command
+from django.db import connection
 from django.test import TestCase
+from django.utils import timezone
 
-from reports.models import AccidentReport
+from reports.models import AccidentReport, REFERENCE_SEQUENCE
 
 
 CSV_HEADER = [
@@ -63,6 +67,22 @@ class HistoricalImportTests(TestCase):
             self.assertTrue(report.is_anonymous)
             self.assertIsNone(report.user)
             self.assertFalse(report.is_demo)
+
+    def test_import_synchronise_la_sequence_des_references(self):
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT setval(%s, 1, true)", [REFERENCE_SEQUENCE])
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_source(directory)
+            call_command("import_historical_reports", source=str(path), stdout=StringIO())
+
+        report = AccidentReport.objects.create(
+            accident_type="COLLISION",
+            accident_date=timezone.localdate() - timedelta(days=1),
+            accident_time="14:30",
+            location=Point(1.2314, 6.1725, srid=4326),
+        )
+        self.assertEqual(report.reference, f"ACC-{timezone.localdate().year}-000041")
 
     def test_reexecution_ne_cree_pas_de_doublon(self):
         with tempfile.TemporaryDirectory() as directory:

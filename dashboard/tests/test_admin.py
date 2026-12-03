@@ -111,7 +111,7 @@ class AdminReportContentTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.report = make_report(user=self.owner, status="PENDING", description="Carrefour du marché")
+        self.report = make_report(user=self.owner, is_anonymous=False, status="PENDING", description="Carrefour du marché")
         self.anon = make_report(is_anonymous=True, status="VERIFIED", location=PARIS)
         self.login("staff")
 
@@ -216,7 +216,7 @@ class AdminActionTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.a = make_report(status="PENDING", user=self.owner)
+        self.a = make_report(status="PENDING", user=self.owner, is_anonymous=False)
         self.b = make_report(status="PENDING", is_anonymous=True)
         self.url = reverse(REPORTS + "changelist")
 

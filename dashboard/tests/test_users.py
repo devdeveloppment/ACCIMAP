@@ -20,7 +20,7 @@ class UserListTests(PersonasTestCase):
         self.bob.is_active = False
         self.bob.save()
         for _ in range(2):
-            make_report(user=self.alice)
+            make_report(user=self.alice, is_anonymous=False)
         make_report(is_anonymous=True)  # anonyme : jamais rattaché à un compte
         self.login("superuser")
         self.url = reverse("dashboard:user_list")

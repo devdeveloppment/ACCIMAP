@@ -57,7 +57,7 @@ class StatusVisibilityTests(TestCase):
 
     def test_proprietaire_ne_voit_pas_son_signalement_en_attente(self):
         owner = User.objects.create_user("90123456")
-        make_report(user=owner, status=ReportStatus.PENDING, injured_count=9)
+        make_report(user=owner, is_anonymous=False, status=ReportStatus.PENDING, injured_count=9)
         self.client.force_login(owner)
         _, data = fetch(self.client)
         self.assertNotIn(9, self.injured(data))

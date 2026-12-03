@@ -4,11 +4,11 @@ from pathlib import Path
 
 from django.contrib.gis.geos import Point
 from django.core.management.base import BaseCommand, CommandError
-from django.db import transaction
+from django.db import connection, transaction
 from django.utils import timezone
 
 from reports.choices import AccidentCause, AccidentType, ReportStatus, Severity
-from reports.models import AccidentReport
+from reports.models import AccidentReport, REFERENCE_SEQUENCE
 
 
 TYPE_MAP = {
@@ -121,6 +121,8 @@ class Command(BaseCommand):
                     )
                 imported += 1
 
+        self._synchronize_reference_sequence()
+
         self.stdout.write(self.style.SUCCESS(
             f"Import historique terminé : {imported} importé(s), {duplicates} doublon(s), "
             f"{conflicts} conflit(s), {len(rejected) - conflicts} rejet(s)."
@@ -128,6 +130,26 @@ class Command(BaseCommand):
         self.stdout.write(f"  Fichier analysé : {detected} ligne(s) détectée(s)")
         for row_number, reason in rejected:
             self.stdout.write(self.style.WARNING(f"  Ligne {row_number} : {reason}"))
+
+    def _synchronize_reference_sequence(self):
+        table = connection.ops.quote_name(AccidentReport._meta.db_table)
+        sequence = connection.ops.quote_name(REFERENCE_SEQUENCE)
+        with connection.cursor() as cursor:
+            cursor.execute(
+                f"""
+                SELECT MAX(SUBSTRING(reference FROM '^ACC-[0-9]{{4}}-([0-9]+)$')::bigint)
+                FROM {table}
+                """
+            )
+            highest_reference = cursor.fetchone()[0]
+            if highest_reference is not None:
+                cursor.execute(
+                    f"""
+                    SELECT setval(%s::regclass, GREATEST(%s, last_value), true)
+                    FROM {sequence}
+                    """,
+                    [REFERENCE_SEQUENCE, highest_reference],
+                )
 
     def _parse_datetime(self, value):
         value = (value or "").strip()

@@ -17,7 +17,7 @@ class PublicSurfaceTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.report = make_report(user=self.owner, status="VERIFIED", description="DESCRIPTION-PRIVEE",
+        self.report = make_report(user=self.owner, is_anonymous=False, status="VERIFIED", description="DESCRIPTION-PRIVEE",
                                   admin_note="NOTE-CONFIDENTIELLE")
 
     def test_aucune_page_publique_ne_pointe_vers_l_administration(self):
@@ -66,7 +66,7 @@ class PhoneNumberContainmentTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.report = make_report(user=self.owner, status="PENDING")
+        self.report = make_report(user=self.owner, is_anonymous=False, status="PENDING")
         self.pages = [reverse(n) for n in ADMIN_PAGES] + [
             reverse("dashboard:report_detail", args=[self.report.pk]),
             reverse("dashboard:report_edit", args=[self.report.pk]),

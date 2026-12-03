@@ -34,6 +34,7 @@ class ReportListTests(PersonasTestCase):
                                    accident_date=today - timedelta(days=30), description="Carrefour du marché")
         self.verified = make_report(status="VERIFIED", accident_type="ROLLOVER", severity="SEVERE",
                                     accident_date=today - timedelta(days=10), user=self.owner,
+                                    is_anonymous=False,
                                     admin_note="Confirmé par la police")
         self.rejected = make_report(status="REJECTED", accident_type="OTHER", severity="CRITICAL",
                                     accident_cause="EXCESSIVE_SPEED",
@@ -65,9 +66,10 @@ class ReportListTests(PersonasTestCase):
         for status, report in [("PENDING", self.pending), ("VERIFIED", self.verified), ("REJECTED", self.rejected)]:
             self.assertEqual(references(self.get(status=status)), [report.reference])
 
-    def test_filtre_mode_identifie_anonyme(self):
-        self.assertEqual(references(self.get(mode="anonymous")), [self.rejected.reference])
-        self.assertCountEqual(references(self.get(mode="identified")), [self.pending.reference, self.verified.reference])
+    def test_ancien_filtre_mode_est_ignore(self):
+        expected = [self.pending.reference, self.verified.reference, self.rejected.reference]
+        self.assertCountEqual(references(self.get(mode="anonymous")), expected)
+        self.assertCountEqual(references(self.get(mode="identified")), expected)
 
     def test_filtre_periode(self):
         today = timezone.localdate()
@@ -102,7 +104,7 @@ class ReportListTests(PersonasTestCase):
     def test_combinaison_de_filtres(self):
         self.assertEqual(references(self.get(status="VERIFIED", mode="identified", accident_type="ROLLOVER", zone="inside")),
                          [self.verified.reference])
-        self.assertEqual(references(self.get(status="VERIFIED", mode="anonymous")), [])
+        self.assertEqual(references(self.get(status="VERIFIED", mode="anonymous")), [self.verified.reference])
 
     def test_filtres_invalides_affichent_une_erreur_et_aucun_resultat(self):
         response = self.get(status="N_IMPORTE_QUOI")
@@ -148,7 +150,7 @@ class ReportDetailTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.identified = make_report(user=self.owner, description="Ligne 1\nLigne 2", location=Point(1.2231, 6.1319, srid=4326))
+        self.identified = make_report(user=self.owner, is_anonymous=False, description="Ligne 1\nLigne 2", location=Point(1.2231, 6.1319, srid=4326))
         self.anonymous = make_report(is_anonymous=True, location=PARIS)
 
     def get(self, report, persona="staff"):
@@ -278,7 +280,7 @@ class EditTests(PersonasTestCase):
     def setUp(self):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
-        self.report = make_report(user=self.owner, status="VERIFIED", location=Point(1.2231, 6.1319, srid=4326))
+        self.report = make_report(user=self.owner, is_anonymous=False, status="VERIFIED", location=Point(1.2231, 6.1319, srid=4326))
         self.url = reverse("dashboard:report_edit", args=[self.report.pk])
         self.login("staff")
         self.data = {"accident_type": "ROLLOVER", "accident_date": "2026-09-01", "accident_time": "07:30",
@@ -449,7 +451,8 @@ class AdminMapTests(PersonasTestCase):
         super().setUp()
         self.owner = User.objects.create_user("90123456")
         self.pending = make_report(status="PENDING", injured_count=1)
-        self.verified = make_report(status="VERIFIED", injured_count=2, user=self.owner, description="DESC-SECRETE")
+        self.verified = make_report(status="VERIFIED", injured_count=2, user=self.owner, is_anonymous=False,
+                                    description="DESC-SECRETE")
         self.rejected = make_report(status="REJECTED", injured_count=3, location=PARIS, is_anonymous=True)
         self.login("staff")
 
@@ -479,7 +482,7 @@ class AdminMapTests(PersonasTestCase):
 
     def test_filtres_de_la_carte_admin(self):
         self.assertEqual([f["properties"]["status"] for f in self.fetch(status="PENDING")[1]["features"]], ["PENDING"])
-        self.assertEqual(len(self.fetch(mode="anonymous")[1]["features"]), 1)
+        self.assertEqual(len(self.fetch(mode="anonymous")[1]["features"]), 3)
         self.assertEqual(len(self.fetch(zone="outside")[1]["features"]), 1)
         self.assertEqual(len(self.fetch(zone="inside")[1]["features"]), 2)
         self.assertEqual(len(self.fetch(accident_type="OTHER")[1]["features"]), 0)
@@ -499,7 +502,7 @@ class AdminMapTests(PersonasTestCase):
 
     def test_page_de_la_carte_admin(self):
         page = self.client.get(reverse("dashboard:map"))
-        for expected in ["Tous les statuts", "En attente", "Rejeté", 'name="status"', 'name="mode"', 'name="zone"', 'id="map-config"']:
+        for expected in ["Tous les statuts", "En attente", "Rejeté", 'name="status"', 'name="zone"', 'id="map-config"']:
             self.assertContains(page, expected)
         for expected in ("Gravité :", "Très grave", "Grave", "Moyenne", "Faible",
                          "sev-critical", "sev-severe", "sev-medium", "sev-low"):

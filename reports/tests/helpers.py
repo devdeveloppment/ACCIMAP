@@ -62,6 +62,7 @@ def make_jpeg_with_exif(size=(400, 200)):
     exif[0x013B] = "Jean Dupont"
     gps = exif.get_ifd(0x8825)
     gps[1], gps[2], gps[3], gps[4] = "N", (6.0, 7.0, 54.0), "E", (1.0, 13.0, 22.0)
+    exif[0x8825] = gps
     buffer = io.BytesIO()
     image.save(buffer, "JPEG", exif=exif)
     return buffer.getvalue()

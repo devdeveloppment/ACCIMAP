@@ -101,7 +101,7 @@ class AnonymityTests(TestCase):
             AccidentReport.objects.filter(pk=report.pk).update(is_anonymous=True, user=self.user)
 
     def test_suppression_utilisateur_conserve_le_signalement(self):
-        report = make_report(user=self.user)
+        report = make_report(user=self.user, is_anonymous=False)
         self.user.delete()
         report.refresh_from_db()
         self.assertIsNone(report.user)

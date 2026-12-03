@@ -97,8 +97,8 @@ class HomePageTests(TestCase):
                 page = self.client.get(reverse(url_name))
                 self.assertEqual(page.status_code, 200)
                 html = page.content.decode()
-                labels = ("Police", "Pompiers", "SAMU", "Urgences")
-                numbers = ("111", "185", "144", "112")
+                labels = ("Sapeur pompier", "Police", "Urgence médicale", "Protection civile/ANPC")
+                numbers = ("118", "117", "8200", "170")
                 positions = [html.index(label) for label in labels]
                 self.assertEqual(positions, sorted(positions))
                 for label, number in zip(labels, numbers):
